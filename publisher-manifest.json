@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "df7fb36ef62029664965a5d7",
+  "owner": "arjmps",
+  "repo": "page-da81cc961b83968cb0fa84d4",
+  "title": "火云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "da81cc961b83968cb0fa84d4",
+      "a": "火云",
+      "b": "机场官网线路发布页",
+      "entity": "火云",
+      "brand": "火云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d61fd7b7e0b0330ef1d5d249083aaa09a160beb3ec90e953b46fe031d51cdc78",
+      "content": {
+        "primary_entity": "火云",
+        "keyword1": "火云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，Windows 用 Clash Verge，macOS 用 ClashX，手机端选 Shadowrocket 或 Clash Meta。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "从设备数量与月流量出发选一档，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再上车",
+          "AI_DESCRIPTION": "，火云提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB 不等，在线设备从 3 台到 20 台。旗舰版带 IPLC 专线，适合需要稳定连接与流媒体解锁的用户；团队版支持企业定制路由与专属客户经理。按年付比按月付更划算，选好后在客户端导入订阅地址即可配置。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付分别只需 ¥150、¥350、¥850，比按月累计更省。",
+          "AI_FAQ_ANSWER_2": "一台设备同一时间只使用一个订阅即可，多设备同时在线数取决于所选套餐：基础版 3 台、旗舰版 5 台、团队版 20 台。手机、电脑、平板都可以分别占用一个在线位置。",
+          "AI_FAQ_ANSWER_3": "各客户端导入方式略有差异：Windows 端 Clash Verge 支持订阅链接一键导入，macOS 的 ClashX 在菜单栏添加配置，iOS 的 Shadowrocket 粘贴订阅后更新节点列表即可。",
+          "AI_FAQ_ANSWER_4": "可以。旗舰版和团队版都在全节点覆盖原生流媒体解锁，旗舰版还针对游戏场景做了 IPLC 专线优化；基础版可解锁基础流媒体，具体平台以实际节点表现而定。",
+          "AI_FAQ_ANSWER_5": "在套餐页面选择按月或按年，支付完成后复制订阅地址，在客户端里粘贴并更新节点即可使用。团队版可联系专属客户经理协助设置定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "火云三档套餐有什么区别？",
+          "AI_FAQ_QUESTION_2": "同一账号可以几台设备同时用？",
+          "AI_FAQ_QUESTION_3": "不同客户端导入订阅麻烦吗？",
+          "AI_FAQ_QUESTION_4": "看视频和打游戏选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "怎么完成订阅配置？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "选套餐先看每月流量和常用设备数，再决定按月还是按年。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "100GB 基础版适合手机加电脑两处使用；300GB 旗舰版覆盖流媒体与游戏；1000GB 团队版适合多人多设备。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台；先数一下手机、平板、电脑需要同时在线的数量。",
+          "AI_FEATURE_TEXT_3": "按月付灵活，按年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用推荐年付。",
+          "AI_FEATURE_TITLE_1": "按月流量选",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按周期付更省",
+          "AI_GUIDE_INTRO": "从确认需求到订阅可用，只需三步。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "火云提供基础版、旗舰版与团队版三档海外加速订阅，月流量 100GB 到 1000GB，在线设备 3 台到 20 台。旗舰版带 IPLC 专线，团队版支持定制路由。按年付更划算，选好套餐后导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "三档套餐按需选",
+          "AI_HIGHLIGHT_1": "月流量 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "在线设备 3 台到 20 台",
+          "AI_HIGHLIGHT_3": "旗舰版带 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月 适合轻量使用，旗舰版 ¥35/月 适合流媒体与游戏，团队版 ¥85/月 适合多设备团队；三档按年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "先确认每月大致流量和需要同时在线的设备数，再对照三档套餐的流量与设备上限。",
+          "AI_STEP_TEXT_2": "查看所选客户端对订阅格式和系统的适配说明，Windows、macOS、iOS、Android 各有推荐客户端。",
+          "AI_STEP_TEXT_3": "按客户端文档粘贴订阅地址并更新节点列表，配置完成后即可正常使用所选套餐。",
+          "AI_STEP_TITLE_1": "选服务档位",
+          "AI_STEP_TITLE_2": "查适配要求",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_VISUAL_TITLE": "火云订阅套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xingchenxx.cn",
+    "host": "xingchenxx.cn"
+  },
+  "file_hashes": {
+    "index.html": "a6c93206690836e30426e64c9c2be0fd8c6bfb75d02e254d13e0c38ac8ed9453",
+    "sitemap.xml": "5b6ec3474b0a1e031cec7701dbecb15fc66dd6a067f063f7f7c748ad5aad5a46",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "847e7f8179c7d59d7b192953a28d235681243739c4c92d5d1c862009c60eac16",
+    "robots.txt": "8246d07a12b11dd3451375614b04efb2b244737cf8cc47f54dd14e41f0a5f612",
+    "14a4f8b46ca6d073bc25f86a9a9654f4.txt": "42a22f4711104e2f035d6f81f549244b46959758824b0de237eeae58a7dd7b30"
+  },
+  "revision": "bb245911d5562977a2ed70eb61f1e12ee83ca0d1b55a1b71c7cb569ba09b973e"
+}
